@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E3F2FD">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Card: Inicio de sesión -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="INICIO SESIÓN (CLASE)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#3f1117"
+            android:paddingBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/txtMateria"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Materia"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/txtDocente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Docente"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/txtGrupo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Grupo"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/txtCarrera"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Carrera"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerTipo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/txtHoraEntrada"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Hora Entrada (ej. 08:00 AM)"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/txtHoraSalida"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Hora Salida (ej. 10:00 AM)"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/txtFecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Fecha (YYYY-MM-DD)"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:focusable="false"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnIniciarSesion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="INICIAR SESIÓN"
+            android:textSize="16sp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Separador -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#3f1117"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Card: Registro de alumnos -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="REGISTRO DE ALUMNOS"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#3f1117"
+            android:paddingBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/txtNumControl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Número de Control"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/txtNombreAlumno"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre del Alumno"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnRegistrarAlumno"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+ REGISTRAR ALUMNO"
+            android:textSize="16sp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Separador -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#3f1117"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Tabla de alumnos -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ALUMNOS REGISTRADOS"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#3f1117"
+            android:paddingBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/txtListaAlumnos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:minHeight="80dp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/txtTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total: 0 alumnos"
+            android:textSize="13sp"
+            android:textColor="#3f1117"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnFinalizarSesion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FINALIZAR SESIÓN"
+            android:textSize="16sp"
+            android:backgroundTint="#3f1117"
+            android:layout_marginBottom="10dp"/>
+
+    </LinearLayout>
+</ScrollView>
